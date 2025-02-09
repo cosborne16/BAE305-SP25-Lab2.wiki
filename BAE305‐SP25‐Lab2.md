@@ -1,4 +1,4 @@
-# Laboratory Report for Lab 1 of BAE305 Spring 2024 
+# Laboratory Report for Lab 2 of BAE305 Spring 2024 
 
 # Lab 2– For Good Measure: Basic Circuits
 
