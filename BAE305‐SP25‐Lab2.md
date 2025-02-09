@@ -25,17 +25,20 @@ Lab goal; summary of work performed; summary of outcome The goal of this lab is 
 
 > Figure 1; Resistors 
 
+
 ![image](https://github.com/user-attachments/assets/23a3002f-197c-4cd1-96c1-87224273f6cc)
 
 > Figure 2; DMM
+
 
 ![image](https://github.com/user-attachments/assets/b9328a26-4727-4164-b515-1a44b77ffecf)
 
 > Figure 3; DC Power Supply
 
+
 ![image](https://github.com/user-attachments/assets/c32972ba-494f-48be-9a2b-705154631533)
 
-> Figure 4; Soldering Station
+> Figure 4; Soldering station
 
 # Test Procedures
 
@@ -67,7 +70,7 @@ When starting Lab 1: Familiarize yourself with the soldering machine and being c
 
 ![image](https://github.com/user-attachments/assets/6bf07836-2dde-427a-be37-e25fc524697a)
 
-> Figure 7; Series Circuit Soldered on board 
+> Figure 7; Series circuit soldered on board 
 
 The circuit was not exactly correct with where the last resistor connected to ground, so we decided to cut the resistor to be able to measure the voltage drop across each resistor.
 
@@ -114,15 +117,15 @@ The circuit was not exactly correct with where the last resistor connected to gr
 
 ### 1. The results obtained for **Objective 2, part 1 step 1** of this lab are shown in the table below. 
 
-> Figure 11; Voltage Drop in Series Circuit
+> Figure 11; Voltage drop in series circuit
 
 ### 2. The results obtained for **Objective 2, part 2.1 step 1** of this lab are shown in the table below. 
 
-> Figure 12; Voltage Drop in Parallel Circuit
+> Figure 12; Voltage drop in parallel circuit
 
 ### 3. The results obtained for **Objective 2, part 2.1 step 2** of this lab are shown in the table below. 
 
-> Figure 13; Voltage Drop and Current Drop Across R5
+> Figure 13; Voltage drop and current drop across R5
 
 ### 4. The results obtained for **Objective 2, part 2.1 step 4** of this lab are shown in the table below. 
 
@@ -134,30 +137,26 @@ The circuit was not exactly correct with where the last resistor connected to gr
 
 ### 6. The results obtained for **Objective 2, part 2.3 step 1** of this lab are shown in the table below. 
 
-> Figure 16; Calculated Thevenin-Norton Equivalents
+> Figure 16; Calculated Thevenin-Norton equivalents
 
 
 ### Overall  
 
 ![image](https://github.com/user-attachments/assets/26f01e0b-0a64-477c-98ca-3fe736ae1c96)
 
-> Figure 17; Testing Picture- Emily
+> Figure 17; Testing picture- Emily
 
 ![image](https://github.com/user-attachments/assets/ce5fb355-22b7-4465-b838-b9261f847e02)
 
-> Figure 18; Testing Picture- Chloe
+> Figure 18; Testing picture- Chloe
 
 # Discussion 
 
-**Other Questions** 
-
-Descriptions/Questions 
-
-**Discussion 1**  
+**Discussion 1:**  How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out?
 
 Description 
 
-**Discussion 2**   
+**Discussion 2:** Does ITH = IL?  
 
 Description 
 
