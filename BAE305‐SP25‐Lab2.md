@@ -8,7 +8,7 @@
 
 # Introduction/Summary 
 
-The goal for *Lab 2– For Good Measure: Basic Circuits* was to practice and/or learn a new skill of soldering, while also creating a basic multiple basic circuits. The series circuit was made to measure voltage drop and the resistors used, as well as working with the solder machine. The parallel circuit was built to. Large part of building these circuits and measuring voltage drop, resistance, and capacitance is proving the validity of KVL and KCL laws. 
+The goal for *Lab 2– For Good Measure: Basic Circuits* was to practice and learn a new skill of soldering, while also creating a basic multiple basic circuits. The series circuit was made to measure voltage drop and the resistors used, as well as working with the solder machine. The parallel circuit was built to. Large part of building these circuits and measuring voltage drop, resistance, and capacitance is proving the validity of KVL and KCL laws. 
 
 Lab goal; summary of work performed; summary of outcome The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... 
 
@@ -128,11 +128,11 @@ Figure 10; Table
 
 ![image](https://github.com/user-attachments/assets/26f01e0b-0a64-477c-98ca-3fe736ae1c96)
 
-> Figure 14; Testing Picture 
+> Figure 14; Testing Picture- Emily
 
 ![image](https://github.com/user-attachments/assets/ce5fb355-22b7-4465-b838-b9261f847e02)
 
-> Figure 15; Testing Picture  
+> Figure 15; Testing Picture- Chloe
 
 # Discussion 
 
