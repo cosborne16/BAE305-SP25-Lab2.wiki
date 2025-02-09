@@ -1,6 +1,6 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024 
 
-# Lab 1 – Well-Equipped: Knowing Your Instruments 
+# Lab 2– For Good Measure: Basic Circuits
 
 *By: Chloe Osborne and Emily Mallory* 
 
@@ -8,7 +8,9 @@
 
 # Introduction/Summary 
 
-Description 
+The goal for *Lab 2– For Good Measure: Basic Circuits* was to practice and/or learn a new skill of soldering, while also creating a basic multiple basic circuits. The series circuit was made to measure voltage drop and the resistors used, as well as working with the solder machine. The parallel circuit was built to. Large part of building these circuits and measuring voltage drop, resistance, and capacitance is proving the validity of KVL and KCL laws. 
+
+Lab goal; summary of work performed; summary of outcome The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... 
 
 # Materials/Test Equipment
 - DMM 
@@ -19,17 +21,25 @@ Description
 - Solder Breadboard 
 - Big Breadboard 
 
-> Figure 1; DMM
+![image](https://github.com/user-attachments/assets/25cdcb06-60b5-4099-a0b6-a55df703fb9a)
 
-> Figure 2; DC Power Supply
+> Figure 1; Resistors 
 
-> Figure 3; Soldering Station
+![image](https://github.com/user-attachments/assets/23a3002f-197c-4cd1-96c1-87224273f6cc)
 
-# Test Procedures 
+> Figure 2; DMM
 
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.  
+![image](https://github.com/user-attachments/assets/b9328a26-4727-4164-b515-1a44b77ffecf)
 
-When starting Lab 1: 
+> Figure 3; DC Power Supply
+
+![image](https://github.com/user-attachments/assets/c32972ba-494f-48be-9a2b-705154631533)
+
+> Figure 4; Soldering Station
+
+# Test Procedures
+
+When starting Lab 1: Familiarize yourself with the soldering machine and being careful with the high temperatures, making sure to carefully set down device and wipe off on a wet sponge. Also, make sure you are correctly measuring the the capacitance and resistance by switching the red cord in the DMM to either the "VΩ" or "mA/μA".
 
 ## Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard 
 
@@ -39,9 +49,13 @@ When starting Lab 1:
 
 ### Step 2: Build the circuit shown below on the solder breadboard and solder the resistors and wires onto it 
 
-> Figure 5; Schematic of series circuit 
+![image](https://github.com/user-attachments/assets/aa3dd8cb-9a76-451e-b53e-719db9245703)
 
-> Figure 6; Station Set up 
+> Figure 5; Schematic of series circuit for Objective 1- Part 1 and Objective 2- Part 1
+
+![image](https://github.com/user-attachments/assets/367b953c-860d-4053-8f79-41c211b0eeee)
+
+> Figure 6; Soldered pieces 
 
 ## Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits 
 
@@ -51,9 +65,11 @@ When starting Lab 1:
 
 **Check the DMM settings AND LEAD CONNEXION and measure the current in the circuit** 
 
-> Figure 7; Schematic for Step 1 
+![image](https://github.com/user-attachments/assets/6bf07836-2dde-427a-be37-e25fc524697a)
 
-> Figure 8; Set up  
+> Figure 7; Series Circuit Soldered on board 
+
+The circuit was not exactly correct with where the last resistor connected to ground, so we decided to cut the resistor to be able to measure the voltage drop across each resistor.
 
 ## Part 2: Parallel Circuit 
 
@@ -61,47 +77,62 @@ When starting Lab 1:
 
 ### Step 1: Use DMM to verify resistor values, then build circuit shown below. Verify DCPS is within 0.1 V of stated voltage 
 
-> Figure 9; Schematic for Step 1 
+### Step 2: Measure and record the voltage drop and current drop across R5. 
+
+![image](https://github.com/user-attachments/assets/dbc487c0-1b85-438e-a28a-dbed30893086)
+
+> Figure 8; Schematic for part 1 and 2
+
+### Step 3: Remove R5 from the circuit. Make sure I3 only goes through R4 now.
+
+### Step 4: Measure and record the currents I1, I2, I3 still with R5 still disconnected from circuit. Keep direction of current flow in mind. 
+
+![image](https://github.com/user-attachments/assets/cecccbff-16aa-48e4-8fae-d6edc9341c7f)
+
+> Figure 9; Schematic for part 3 and 4 of 2.1 and for 2.2
  
-### Step 2: Measure and  
+### Part 2.2: KVL 
 
-### Step 3 
+### This step continues with R5 disconnected from circuit
 
-Step 3 Description 
+### Step 1: Measure and record voltage drop across all resistors, R1, R2, R3, and R4 using the DMM.
 
-> Figure 10; Schematic for Step 3 
+*Note: Calculated voltages for R1-R4 should be calculated without R5 in the circuit. The voltage drop and current through R5 should be calculated separately as they will need to be compared to the Thevenin values.*
 
-### Step 4 
+### Part 2.3: Thevenin
 
-Step 4 Description 
+### Step 1:  Calculate RTH, VTH, IN, VL, and IL. Use the measured values for R1, R2, R3, and R4 used in 2.2.
 
-> Figure 11; Schematic for Step 4 
+### Step 2: Compare with measured results for IL and VL in 2.1. 
+
 
 # Results 
 
 ### 1. The results obtained for step 1 of this lab are shown in the table below. 
 
-Figure 12; Table 
+Figure 10; Table 
 
 ### 2. The results obtained for step 2 of this lab are shown in the table below. 
 
-> Figure 13; Table  
+> Figure 11; Table  
 
 ### 3. The results obtained for step 3 of this lab are shown in the table below. 
 
-> Figure 14; Table  
+> Figure 12; Table  
 
 ### 4. The results obtained for step 4 of this lab are shown below. 
 
-> Figure 15; Table 
+> Figure 13; Table 
 
 ### Overall  
 
-> Figure 16; Testing Picture 
+![image](https://github.com/user-attachments/assets/26f01e0b-0a64-477c-98ca-3fe736ae1c96)
 
-> Figure 17; Testing Picture 
+> Figure 14; Testing Picture 
 
-> Figure 18; Testing Picture 
+![image](https://github.com/user-attachments/assets/ce5fb355-22b7-4465-b838-b9261f847e02)
+
+> Figure 15; Testing Picture  
 
 # Discussion 
 
