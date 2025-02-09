@@ -8,7 +8,7 @@
 
 # Introduction/Summary 
 
-The goal for *Lab 2– For Good Measure: Basic Circuits* was to practice and learn a new skill of soldering, while also creating a basic multiple basic circuits. The series circuit (Objective 1 and Objective 2.1) was made to measure voltage drop and the resistors used, as well as working with the solder machine.
+The goal for *Lab 2– For Good Measure: Basic Circuits* was to practice and learn a new skill of soldering, while also creating a basic multiple basic circuits. The series circuit (Objective 1 and Objective 2.1) was made to measure voltage drop and the resistors used, as well as working with the solder machine. Next 
 
 Lab goal; summary of work performed; summary of outcome The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... 
 
