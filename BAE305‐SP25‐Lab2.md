@@ -8,7 +8,7 @@
 
 # Introduction/Summary 
 
-The goal for *Lab 2– For Good Measure: Basic Circuits* was to practice and learn a new skill of soldering, while also creating a basic multiple basic circuits. The series circuit was made to measure voltage drop and the resistors used, as well as working with the solder machine. The parallel circuit was built to. Large part of building these circuits and measuring voltage drop, resistance, and capacitance is proving the validity of KVL and KCL laws. 
+The goal for *Lab 2– For Good Measure: Basic Circuits* was to practice and learn a new skill of soldering, while also creating a basic multiple basic circuits. The series circuit (Objective 1 and Objective 2.1) was made to measure voltage drop and the resistors used, as well as working with the solder machine.
 
 Lab goal; summary of work performed; summary of outcome The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... 
 
@@ -45,7 +45,7 @@ When starting Lab 1: Familiarize yourself with the soldering machine and being c
 
 ## Part 1: Series Circuit 
 
-### Step 1: Use DMM to verify resistor values of what the resistors given 
+### Step 1: Use DMM to verify resistor values of what the resistors given: Vin= 10V, R1=1K, R2=2.2K, R3=5.1K. 
 
 ### Step 2: Build the circuit shown below on the solder breadboard and solder the resistors and wires onto it 
 
@@ -75,7 +75,7 @@ The circuit was not exactly correct with where the last resistor connected to gr
 
 ### Part 2.1: KCL 
 
-### Step 1: Use DMM to verify resistor values, then build circuit shown below. Verify DCPS is within 0.1 V of stated voltage 
+### Step 1: Use DMM to verify resistor values (Vin = 12V, R1 = 4.7kΩ, R2 = 6.8kΩ, R3 = 15kΩ, R4 = 220kΩ), then build circuit shown below. Verify DCPS is within 0.1 V of stated voltage 
 
 ### Step 2: Measure and record the voltage drop and current drop across R5. 
 
@@ -108,31 +108,44 @@ The circuit was not exactly correct with where the last resistor connected to gr
 
 # Results 
 
-### 1. The results obtained for step 1 of this lab are shown in the table below. 
+![image](https://github.com/user-attachments/assets/8d8c3243-2912-409e-8ba6-0903bdfcf869)
 
-Figure 10; Table 
+> Figure 10; Table of all measured resistors 
 
-### 2. The results obtained for step 2 of this lab are shown in the table below. 
+### 1. The results obtained for **Objective 2, part 1 step 1** of this lab are shown in the table below. 
 
-> Figure 11; Table  
+> Figure 11; Voltage Drop in Series Circuit
 
-### 3. The results obtained for step 3 of this lab are shown in the table below. 
+### 2. The results obtained for **Objective 2, part 2.1 step 1** of this lab are shown in the table below. 
 
-> Figure 12; Table  
+> Figure 12; Voltage Drop in Parallel Circuit
 
-### 4. The results obtained for step 4 of this lab are shown below. 
+### 3. The results obtained for **Objective 2, part 2.1 step 2** of this lab are shown in the table below. 
 
-> Figure 13; Table 
+> Figure 13; Voltage Drop and Current Drop Across R5
+
+### 4. The results obtained for **Objective 2, part 2.1 step 4** of this lab are shown in the table below. 
+
+> Figure 14; Current with R5 disconnected
+
+### 5. The results obtained for **Objective 2, part 2.2 step 1** of this lab are shown in the table below. 
+
+> Figure 15; Voltage drop across all resistors
+
+### 6. The results obtained for **Objective 2, part 2.3 step 1** of this lab are shown in the table below. 
+
+> Figure 16; Calculated Thevenin-Norton Equivalents
+
 
 ### Overall  
 
 ![image](https://github.com/user-attachments/assets/26f01e0b-0a64-477c-98ca-3fe736ae1c96)
 
-> Figure 14; Testing Picture- Emily
+> Figure 17; Testing Picture- Emily
 
 ![image](https://github.com/user-attachments/assets/ce5fb355-22b7-4465-b838-b9261f847e02)
 
-> Figure 15; Testing Picture- Chloe
+> Figure 18; Testing Picture- Chloe
 
 # Discussion 
 
