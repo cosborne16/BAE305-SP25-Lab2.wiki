@@ -8,9 +8,9 @@
 
 # Introduction/Summary 
 
-The goal for *Lab 2– For Good Measure: Basic Circuits* was to practice and learn a new skill of soldering, while also creating a basic multiple basic circuits. The series circuit (Objective 1 and Objective 2.1) was made to measure voltage drop and the resistors used, as well as working with the solder machine. Next 
+The goal of this lab, *Lab 2– For Good Measure: Basic Circuits*, is to build simple circuits based off the schematics provided while measuring currents and voltages with the DMM to verify KVL, KCL, Thevenin's/Norton's, and the superposition theorem. Another goal of this lab is to use the solder provided to seal your series circuit onto a small circuit board. This lab began with a series circuit (Objective 1 and Objective 2 Part 1) that was made and soldered on the circuit board, in which we measured the resistors used, as well as voltage drop across each resistor. Next starting Objective 2.1 and 2.2 proving KCL and KVL, and  dives into building a parallel circuit on a breadboard provided, and measuring the current across resistors, voltage drop, and current drop across one resistor, as well as voltage drop across all individually. These measurements were taken all with the DMM. Finally, proving Thevenin's Theorem, calculating RTH, VTH, IN, VL, and IL and comparing these results to already measured values of IL and VL. 
 
-Lab goal; summary of work performed; summary of outcome The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... 
+Overall, there were many different parts to this lab from simply measuring resistors making sure they are within tolerance or making note it they aren't; to measuring voltage, current, and voltage drop and current drop. Understanding what these values mean and how they relate to each other, V=I*R, is the main takeaway. 
 
 # Materials/Test Equipment
 - DMM 
