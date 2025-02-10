@@ -116,6 +116,7 @@ The circuit was not exactly correct with where the last resistor connected to gr
 > Figure 10; Table of all measured resistors 
 
 ### 1. The results obtained for **Objective 2, part 1 step 1** of this lab are shown in the table below. 
+![image](https://github.com/user-attachments/assets/2c942004-d4aa-4e51-824d-b8d8c22a16e6)
 
 > Figure 11; Voltage drop in series circuit
 
