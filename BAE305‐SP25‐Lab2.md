@@ -167,7 +167,7 @@ The circuit was not exactly correct with where the last resistor connected to gr
 
 **Discussion 1:**  How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out?
 
-Description 
+
 To calculate power dissipation, we use the formula: P=V^2/R
 
 where: 
@@ -198,6 +198,7 @@ Yes, the power in is equal to the power out, confirming energy conservation in t
 
 
 **Discussion 2:** Does ITH = IL?  
+
 The Thevenin equivalent voltage (VTH) is the open-circuit voltage at the terminals where R5 (RL) was connected. From the above measurements, VTH = 3.526V, which matches the voltage drop across R4 when R5 was removed.
 
 VTH = 3.526V (Correct, as it equals V4 from Table 3)
