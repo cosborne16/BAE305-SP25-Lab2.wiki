@@ -146,6 +146,8 @@ The circuit was not exactly correct with where the last resistor connected to gr
 > Figure 15; Voltage drop across all resistors
 
 ### 6. The results obtained for **Objective 2, part 2.3 step 1** of this lab are shown in the table below. 
+![image](https://github.com/user-attachments/assets/74370728-0eb2-4d1d-9e50-ca0144bb0162)
+
 
 > Figure 16; Calculated Thevenin-Norton equivalents
 
