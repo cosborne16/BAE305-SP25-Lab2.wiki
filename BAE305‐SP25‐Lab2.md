@@ -174,7 +174,14 @@ where:
 P is power in watts (W), 
 V is the voltage drop across the resistor (V), 
 R is the resistance in ohms (Ω).
-![image](https://github.com/user-attachments/assets/68ddbb38-8b7b-4af1-a770-513f26aa2f18)
+
+P1 = 8.45V^2 / 4.7kΩ = 71.4V / 4700 Ω = 0.0152 W = 15.2 mW
+
+P2 = 1.1V^2 / 6.8 kΩ = 1.2V / 6800 Ω = 0.00018 W = 1.8 mW
+
+P3 = 2.43V^2 / 15 kΩ = 5.93V / 15000 Ω = 0.0004 W = 0.40 mW
+
+P4 = 3.526V^2 / 220 kΩ = 12.43V / 220000 Ω = 0.0000565 W = 56.5 µW
 
 
 **Discussion 2:** Does ITH = IL?  
