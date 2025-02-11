@@ -121,7 +121,8 @@ The circuit was not exactly correct with where the last resistor connected to gr
 > Figure 11; Voltage drop in series circuit
 
 ### 2. The results obtained for **Objective 2, part 2.1 step 1** of this lab are shown in the table below. 
-![image](https://github.com/user-attachments/assets/146645c9-a353-4294-b68c-83dc8806ab77)
+![image](https://github.com/user-attachments/assets/6f395849-6f92-4fdb-835b-c624b089886b)
+
 
 
 > Figure 12; Voltage drop in parallel circuit
