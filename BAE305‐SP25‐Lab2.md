@@ -213,7 +213,7 @@ Yes, the power in is equal to the power out, confirming energy conservation in t
 
 The Thevenin equivalent voltage (VTH) is the open-circuit voltage at the terminals where R5 (RL) was connected. From the above measurements, VTH = 3.526V, which matches the voltage drop across R4 when R5 was removed.
 
-VTH = 3.526V (Correct, as it equals V4 from Table 3)
+VTH = 3.526V (Correct, as it equals V4 from Figure 15)
 
 The Thevenin equivalent resistance (RTH) is found by deactivating the voltage source (setting Vin = 0V) and calculating the equivalent resistance seen from the open terminals.
 
