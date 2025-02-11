@@ -42,15 +42,15 @@ Overall, there were many different parts to this lab from simply measuring resis
 
 # Test Procedures
 
-When starting Lab 1: Familiarize yourself with the soldering machine and being careful with the high temperatures, making sure to carefully set down device and wipe off on a wet sponge. Also, make sure you are correctly measuring the the capacitance and resistance by switching the red cord in the DMM to either the "VΩ" or "mA/μA".
+When starting Lab 1: Familiarize yourself with the soldering machine be careful with the high temperatures, making sure to carefully set down device and wipe off the tip on a wet sponge. Also, make sure you are correctly measuring the the capacitance and resistance by switching the red cord in the DMM to either the "VΩ" or "mA/μA".
 
-## Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard 
+## Objective 1: Learn how to solder and build a simple circuit, soldering it on a circuit board
 
 ## Part 1: Series Circuit 
 
 ### Step 1: Use DMM to verify resistor values of what the resistors given: Vin= 10V, R1=1K, R2=2.2K, R3=5.1K. 
 
-### Step 2: Build the circuit shown below on the solder breadboard and solder the resistors and wires onto it 
+### Step 2: Build the circuit shown below on the solder circuit board and solder the resistors and wires onto it 
 
 ![image](https://github.com/user-attachments/assets/aa3dd8cb-9a76-451e-b53e-719db9245703)
 
@@ -78,7 +78,7 @@ The circuit was not exactly correct with where the last resistor connected to gr
 
 ### Part 2.1: KCL 
 
-### Step 1: Use DMM to verify resistor values (Vin = 12V, R1 = 4.7kΩ, R2 = 6.8kΩ, R3 = 15kΩ, R4 = 220kΩ), then build circuit shown below. Verify DCPS is within 0.1 V of stated voltage 
+### Step 1: Use DMM to verify resistor values (Vin = 12V, R1 = 4.7kΩ, R2 = 6.8kΩ, R3 = 15kΩ, R4 = 220kΩ), then build circuit shown below. Verify DCPS is within 0.1 V of stated voltage. 
 
 ### Step 2: Measure and record the voltage drop and current drop across R5. 
 
@@ -115,22 +115,22 @@ The circuit was not exactly correct with where the last resistor connected to gr
 
 > Figure 10; Table of all measured resistors 
 
-Resistors were measured using a Fluke DMM.
+Resistors were measured using the DMM.
 
 ### 1. The results obtained for **Objective 2, part 1 step 1** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/2c942004-d4aa-4e51-824d-b8d8c22a16e6)
 
 > Figure 11; Voltage drop in series circuit
 
-Components were soldered to the breadboard and voltage drop was measured across each resistor using a Fluke DMM.
+Components were soldered to the breadboard and voltage drop was measured across each resistor using the DMM.
 
 ### 2. The results obtained for **Objective 2, part 2.1 step 1** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/6f395849-6f92-4fdb-835b-c624b089886b)
 
 
-> Figure 12; Voltage drop in parallel circuit
+> Figure 12; Resistor values in circuit and voltage drop in parallel circuit
 
-Circuit was built on a typical breadboard and a Flue DMM was used to measure voltage and verify resistor values.
+Circuit was built on a typical breadboard and the DMM was used to measure voltage and verify resistor values.
 
 ### 3. The results obtained for **Objective 2, part 2.1 step 2** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/d294ee0a-0507-40b3-8a59-cc73efaf6eab)
@@ -138,7 +138,7 @@ Circuit was built on a typical breadboard and a Flue DMM was used to measure vol
 
 > Figure 13; Voltage drop and current drop across R5
 
-Voltage was recorded and measured across R5 to RL with R5 still in the circuit.
+Voltage drop and current drop were measured and recorded and measured across R5 to RL with R5 still in the circuit.
 
 ### 4. The results obtained for **Objective 2, part 2.1 step 4** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/e802293d-103a-48f8-b5db-f0403d17f6ea)
@@ -241,6 +241,6 @@ ITH does not equal IL, which aligns with Thevenin's Theorem expectations.
 
 # Conclusion 
 
-In conclusion, the experiments conducted in this lab provided valuable insight into the application of Kirchhoff's Voltage Law (KVL), Kirchhoff's Current Law (KCL), and the Thevenin’s and Superposition theorems in analyzing electrical circuits. The measurements taken from the series and parallel circuits successfully validated KVL and KCL, as the voltage drops across the resistors in the series circuit and the current splits correctly in the parallel circuit, demonstrating the following of these fundamental principles. Additionally, the calculated and measured values for Thevenin’s and Superposition theorems were compared, confirming that the theoretical values closely matched the experimental results. This indicates that the simplifications made using Thevenin’s equivalent circuit and the superposition principle are reliable for circuit analysis.
+Overall, *Lab 2– For Good Measure: Basic Circuits*, led us through two basic types of circuits, parallel and series, and measuring basic values like voltage, current, and resistance of the resistors we used. Each step of the lab played a crucial role in developing an proving the application of KCL, KVL, Thevenin/ Norton theorem, and superposition theorem. The measurements taken from the series and parallel circuits successfully validated KVL and KCL, as the voltage drops across the resistors in the series circuit and the current splits correctly in the parallel circuit, demonstrating the of these fundamental principles. Additionally, the calculated and measured values for Thevenin’s and Superposition theorems were compared, and the difference between them is very small. This proves that the simplifications made using Thevenin’s equivalent circuit and the superposition principle are validated from the results in this lab.
 
-The results also reinforced the importance of accurate measurements when applying these laws and theorems. Discrepancies between calculated and measured values, especially in the case of current and voltage measurements, were minimal, demonstrating the effectiveness of both KCL and KVL in real-world circuit applications. Furthermore, the use of Thevenin’s theorem provided a simplified approach to analyzing complex circuits by reducing them to equivalent voltage sources and resistances, which aligns with the theoretical predictions. This lab highlighted the utility of these fundamental tools in electrical engineering, laying a solid foundation for more advanced circuit analysis techniques.
+The results also reinforced the importance of accurate measurements when applying these laws and theorems. The use of the DMM and making sure the red cord is in the correct "channel" depending on Resistance or capacitance is important. Also, making sure you are measuring the correct part of the circuit, leading you to correct values and what makes sense in the circuit. Discrepancies between calculated and measured values, especially in the case of current and voltage measurements, were minimal. This further proves both KCL and KVL in real-world circuit applications. Additionally the use of Thevenin’s theorem provided a simplified approach to analyzing complex circuits by reducing them to equivalent voltage sources and resistances. Overall, this lab furthered our learning on building simple circuits and knowing the proper measuring techniques of the most basic values in circuits. 
