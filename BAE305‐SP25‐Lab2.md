@@ -161,6 +161,7 @@ Current was recorded and measured across R5 to RL with R5 still in the circuit.
 
 > Figure 16; Calculated Thevenin-Norton equivalents
 
+Values were found using measured voltages and resistances and using equations that are described in Discussion Question 2.
 
 ### Overall  
 
