@@ -114,30 +114,34 @@ The circuit was not exactly correct with where the last resistor connected to gr
 ![image](https://github.com/user-attachments/assets/8d8c3243-2912-409e-8ba6-0903bdfcf869)
 
 > Figure 10; Table of all measured resistors 
+Resistors were measured using a Fluke DMM.
 
 ### 1. The results obtained for **Objective 2, part 1 step 1** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/2c942004-d4aa-4e51-824d-b8d8c22a16e6)
 
 > Figure 11; Voltage drop in series circuit
+Components were soldered to the breadboard and voltage drop was measured across each resistor using a Fluke DMM.
 
 ### 2. The results obtained for **Objective 2, part 2.1 step 1** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/6f395849-6f92-4fdb-835b-c624b089886b)
 
 
-
 > Figure 12; Voltage drop in parallel circuit
+Circuit was built on a typical breadboard and a Flue DMM was used to measure voltage and verify resistor values.
 
 ### 3. The results obtained for **Objective 2, part 2.1 step 2** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/d294ee0a-0507-40b3-8a59-cc73efaf6eab)
 
 
 > Figure 13; Voltage drop and current drop across R5
+Voltage was recorded and measured across R5 to RL with R5 still in the circuit.
 
 ### 4. The results obtained for **Objective 2, part 2.1 step 4** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/e802293d-103a-48f8-b5db-f0403d17f6ea)
 
 
 > Figure 14; Current with R5 disconnected
+Current was recorded and measured across R5 to RL with R5 still in the circuit.
 
 ### 5. The results obtained for **Objective 2, part 2.2 step 1** of this lab are shown in the table below. 
 ![image](https://github.com/user-attachments/assets/3aa10cfb-e301-4520-a11f-1698d2f11233)
