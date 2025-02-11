@@ -125,10 +125,10 @@ The circuit was not exactly correct with where the last resistor connected to gr
 
 
 > Figure 12; Voltage drop in parallel circuit
-![image](https://github.com/user-attachments/assets/ae7fe516-2cb6-44db-884f-c17d353ca15a)
-
 
 ### 3. The results obtained for **Objective 2, part 2.1 step 2** of this lab are shown in the table below. 
+![image](https://github.com/user-attachments/assets/d294ee0a-0507-40b3-8a59-cc73efaf6eab)
+
 
 > Figure 13; Voltage drop and current drop across R5
 
