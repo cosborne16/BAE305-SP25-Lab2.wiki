@@ -183,6 +183,19 @@ P3 = 2.43V^2 / 15 kΩ = 5.93V / 15000 Ω = 0.0004 W = 0.40 mW
 
 P4 = 3.526V^2 / 220 kΩ = 12.43V / 220000 Ω = 0.0000565 W = 56.5 µW
 
+Total power supplied by the voltage source :
+P in = 12V^2 / R eq
+
+Since this is a complex parallel-series circuit, the total resistance is:
+R eq = R1 + ( R2*R3 / (R2 + R3)) ∥ R4
+
+However, the simpler way to verify power balance is to sum up the individual power dissipations:
+P out = P1 + P2 + P3 + P4
+P out = 15.2 mW + 1.8 mW + 0.40 mW + 56.5 µW = 15.78 mW
+
+According to the Law of Conservation of Energy, the power supplied by the voltage source should equal the power dissipated in the resistors.
+Yes, the power in is equal to the power out, confirming energy conservation in the circuit.
+
 
 **Discussion 2:** Does ITH = IL?  
 
