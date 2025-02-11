@@ -197,6 +197,8 @@ According to the Law of Conservation of Energy, the power supplied by the voltag
 Yes, the power in is equal to the power out, confirming energy conservation in the circuit.
 
 
+
+
 **Discussion 2:** Does ITH = IL?  
 
 The Thevenin equivalent voltage (VTH) is the open-circuit voltage at the terminals where R5 (RL) was connected. From the above measurements, VTH = 3.526V, which matches the voltage drop across R4 when R5 was removed.
@@ -226,11 +228,6 @@ According to Thevenin’s Theorem: IN does not equal IL. Instead, IN represents 
 
 ITH does not equal IL, which aligns with Thevenin's Theorem expectations.
 
-Description 
-
-**Further Comments** 
-
-Description 
 
 # Conclusion 
 
