@@ -133,6 +133,8 @@ The circuit was not exactly correct with where the last resistor connected to gr
 > Figure 13; Voltage drop and current drop across R5
 
 ### 4. The results obtained for **Objective 2, part 2.1 step 4** of this lab are shown in the table below. 
+![image](https://github.com/user-attachments/assets/e802293d-103a-48f8-b5db-f0403d17f6ea)
+
 
 > Figure 14; Current with R5 disconnected
 
