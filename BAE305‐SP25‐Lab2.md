@@ -198,6 +198,32 @@ Yes, the power in is equal to the power out, confirming energy conservation in t
 
 
 **Discussion 2:** Does ITH = IL?  
+The Thevenin equivalent voltage (VTH) is the open-circuit voltage at the terminals where R5 (RL) was connected. From the above measurements, VTH = 3.526V, which matches the voltage drop across R4 when R5 was removed.
+
+VTH = 3.526V (Correct, as it equals V4 from Table 3)
+
+The Thevenin equivalent resistance (RTH) is found by deactivating the voltage source (setting Vin = 0V) and calculating the equivalent resistance seen from the open terminals.
+
+Using the given value:
+(1 / RTH) = (1 / R123) + (1 / R4)
+(1 / RTH) = (1 / 26.5 kΩ) + (1 / 220 kΩ)
+RTH = (26.5 kΩ * 220 kΩ) / (26.5 kΩ + 220 kΩ)
+RTH = 23.8 kΩ 
+
+The Norton current (IN) is given by: I N = (V TH / R TH)
+Substituting the given values: IN = (3.526V / 23.8 kΩ) = 0.148 mA
+
+When RL = 2.2 kΩ is reconnected, the voltage across it is: 
+VL = VTH * (RL / (RL + RTH))
+VL = 3.526V * (2.2kΩ / (2.2 kΩ + 23.8 kΩ))
+VL = 3.526V * (2.2 kΩ / 26 kΩ) = 0.3 V
+
+Similarly, the load current (IL) is: 
+IL = (VL / RL) = (0.3V / 2.2 kΩ) = 0.136 mA
+
+According to Thevenin’s Theorem: IN does not equal IL. Instead, IN represents the current that would flow if RL were replaced by a short circuit (zero resistance). The actual current IL is determined by VL and RL.
+
+ITH does not equal IL, which aligns with Thevenin's Theorem expectations.
 
 Description 
 
